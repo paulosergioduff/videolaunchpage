@@ -1,0 +1,1 @@
+ffmpeg -i video.mp4 -c:v libx264 -c:a aac -hls_time 10 -hls_playlist_type vod -hls_segment_filename "segment_%03d.ts" video.m3u8
